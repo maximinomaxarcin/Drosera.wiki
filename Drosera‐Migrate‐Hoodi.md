@@ -20,7 +20,7 @@ sudo ufw enable</pre>
 <pre>bash curl -L https://app.drosera.io/install | bash && \ source ~/.bashrc && \ droseraup</pre>
 
 ## Edit your drosera.toml config
-<pre>cd ~/Drosera-Network && nano drosera.toml</pre>
+<pre>cd ~/my-drosera-trap && nano drosera.toml</pre>
 
 <pre>ethereum_rpc = "https://ethereum-hoodi-rpc.publicnode.com"
 drosera_rpc = "https://relay.hoodi.drosera.io"
